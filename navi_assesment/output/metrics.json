@@ -1,0 +1,10 @@
+{
+  "name": "LightGBM",
+  "params": "learning_rate=0.03, num_leaves=15",
+  "roc_auc": 0.6543065529224412,
+  "average_precision": 0.16552749982629655,
+  "log_loss": 0.6003039545987139,
+  "brier_score": 0.20761626908093628,
+  "threshold": 0.5655100275196157,
+  "f1": 0.2336578581363004
+}
